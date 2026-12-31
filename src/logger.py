@@ -1,6 +1,3 @@
-# FileAlchemy
-# logger.py
-
 from datetime import datetime
 from config import LOG_DIR
 

@@ -1,6 +1,3 @@
-# FileAlchemy
-# main.py
-
 from logger import write_log
 from ai_processor import enhance_image
 from config import (
