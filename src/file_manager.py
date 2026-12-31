@@ -1,7 +1,3 @@
-# SuperFileManager
-# file_manager.py
-# Version: 6.3
-
 from pathlib import Path
 from shutil import copy2, move
 from PIL import Image
@@ -130,14 +126,6 @@ def get_image_dpi(file):
 
 
 def get_unique_filename(destination_folder, file_name):
-    """
-    Return a unique filename if the same name already exists.
-    Example:
-    photo.jpg
-    photo (1).jpg
-    photo (2).jpg
-    """
-
     destination = destination_folder / file_name
 
     if not destination.exists():
@@ -172,7 +160,7 @@ def rename_file(file, new_name):
 
 
 def copy_file(file, destination_folder):
-    try:                                                        # Fix: try ke baad nayi line
+    try:
         destination = get_unique_filename(destination_folder, file.name)
 
         copy2(file, destination)

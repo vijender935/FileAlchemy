@@ -1,4 +1,4 @@
-name: SuperFileManager CI
+name: FileAlchemy CI
 
 on:
   push:

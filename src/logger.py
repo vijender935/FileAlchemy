@@ -1,7 +1,3 @@
-# SuperFileManager
-# logger.py
-# Version: 2.6
-
 from datetime import datetime
 from config import LOG_DIR
 
