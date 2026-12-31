@@ -2,8 +2,8 @@
 from pathlib import Path
 
 # ========= PROJECT INFO =========
-PROJECT_NAME = "SuperFileManager"
-VERSION = "1.0.0"
+PROJECT_NAME = "FileAlchemy"
+VERSION = "3.1.0"
 
 # ========= PHONE STORAGE ROOT =========
 PROJECT_ROOT = Path("/storage/emulated/0/SuperFileManager")

@@ -1,6 +1,5 @@
-# SuperFileManager
+# FileAlchemy
 # main.py
-# Version: 7.0
 
 from logger import write_log
 from ai_processor import enhance_image

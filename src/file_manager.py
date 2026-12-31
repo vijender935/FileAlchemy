@@ -1,6 +1,5 @@
-# SuperFileManager
+# FileAlchemy
 # file_manager.py
-# Version: 6.3
 
 from pathlib import Path
 from shutil import copy2, move

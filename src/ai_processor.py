@@ -1,3 +1,6 @@
+# FileAlchemy
+# ai_processor.py
+
 from PIL import Image, ImageFilter
 
 
